@@ -2,8 +2,20 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "create-soroban-app",
-  description: "Scaffold your Soroban smart contract project in seconds",
+  title: "create-soroban-app | Soroban Project Generator",
+  description: "Scaffold your Soroban smart contract project in seconds — no CLI required.",
+  openGraph: {
+    title: "create-soroban-app",
+    description: "Scaffold your Soroban smart contract project in seconds.",
+    url: "https://create-soroban-app.vercel.app",
+    siteName: "create-soroban-app",
+    type: "website",
+  },
+  twitter: {
+    card: "summary",
+    title: "create-soroban-app",
+    description: "Scaffold your Soroban smart contract project in seconds.",
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

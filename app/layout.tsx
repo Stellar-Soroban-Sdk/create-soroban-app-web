@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import FreighterConnect from "@/components/FreighterConnect";
 import "highlight.js/styles/github-dark.css";
 import "./globals.css";
 
@@ -48,6 +49,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             >
               Docs
             </a>
+            <FreighterConnect />
           </div>
         </nav>
         {children}

@@ -54,10 +54,10 @@ function PreviewContent() {
       </div>
 
       {/* Split pane */}
-      <div className="flex flex-1 overflow-hidden">
+      <div className="flex flex-col sm:flex-row flex-1 overflow-hidden">
         {/* File tree */}
         <div
-          className="w-56 shrink-0 border-r overflow-y-auto"
+          className="w-full sm:w-56 shrink-0 border-r border-b sm:border-b-0 overflow-y-auto"
           style={{ borderColor: "var(--border)", background: "var(--surface)" }}
         >
           <FileTree files={files} selectedFile={selectedFile} onSelect={setSelectedFile} />

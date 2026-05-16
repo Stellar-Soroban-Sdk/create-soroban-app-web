@@ -25,7 +25,7 @@ export default function TemplateCard({ template, selected }: Props) {
 
   return (
     <div
-      className="rounded-xl p-6 flex flex-col gap-4 border transition-all cursor-pointer hover:scale-[1.02]"
+      className="rounded-xl p-6 flex flex-col gap-4 border transition-all cursor-pointer hover:scale-[1.02] hover:shadow-lg"
       style={{
         background: "var(--surface)",
         borderColor: selected ? color : "var(--border)",
